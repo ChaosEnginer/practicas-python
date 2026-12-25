@@ -25,7 +25,7 @@ print(pla)
 #diccionario
 countries2 = [[('Finlandia', 'Helsinki')], [('Suecia', 'Estocolmo')], [('Noruega', 'Oslo')]]
 
-dic = [[{'pais': a, 'ciudad' : b} for a,b in grupo] for grupo in countries2]
+dic = [{'pais': a, 'ciudad' : b} for grupo in countries2 for a,b in grupo ]
 
 print(dic)
 
